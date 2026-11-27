@@ -4,73 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Delete your OrbitFiles account</title>
-<meta name="description" content="How to delete your OrbitFiles account and the data stored with it: in the app, or by email if you no longer have the app.">
-<!-- Published at https://usmanb6.github.io/orbitfiles/privacy/delete-account/ from the public repo usmanb6/orbitfiles: copy changes there. This is the account deletion page Google Play asks for (Data safety › Data deletion). Keep in step with the privacy policy and server/README.md (backups). -->
-<style>
-  :root {
-    --bg: #F6F7F9; --surface: #FFFFFF; --border: #E3E6EB;
-    --text: #14171C; --muted: #5B6472; --accent: #2F5BEA;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0F1115; --surface: #171A20; --border: #2A2F38;
-      --text: #ECEEF2; --muted: #A2AAB8; --accent: #7C9BFF; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
-  header svg { width: 52px; height: 52px; flex: none; }
-  h1 { font-size: 26px; line-height: 1.25; margin: 0; }
-  .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
-  .summary { background: var(--surface); border: 1px solid var(--border);
-    border-radius: 12px; padding: 16px 18px; margin-bottom: 8px; }
-  h2 { font-size: 19px; margin: 32px 0 8px; }
-  ul, ol { padding-left: 22px; } li { margin: 6px 0; }
-  a { color: var(--accent); }
-  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
-</style>
+<link rel="canonical" href="https://orbitfiles.app/privacy/delete-account/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://orbitfiles.app/privacy/delete-account/">
+<script>location.replace("https://orbitfiles.app/privacy/delete-account/" + location.search + location.hash);</script>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:480px;margin:0 auto;padding:64px 16px;text-align:center}</style>
 </head>
 <body>
-<main>
-  <header>
-    <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#2F5BEA"/><g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M29.9 27.7A30 30 0 0 1 70.1 27.7M65.1 27.5 70.1 27.7 69.4 22.8"/><path d="M79.3 43.8A30 30 0 0 1 59.3 78.5M61.9 74.3 59.3 78.6 63.9 80.4"/><path d="M40.7 78.5A30 30 0 0 1 20.7 43.8M23 48.2 20.6 43.7 16.7 46.8"/></g><circle cx="24" cy="35" r="8" fill="#F28A12" stroke="#2F5BEA" stroke-width="3"/><circle cx="76" cy="35" r="8" fill="#38B2F5" stroke="#2F5BEA" stroke-width="3"/><circle cx="50" cy="80" r="8" fill="#22C55E" stroke="#2F5BEA" stroke-width="3"/><rect x="35" y="37" width="30" height="26" rx="8" fill="#fff"/><path d="M41 45a2 2 0 0 1 2-2h5l2.5 2.5H57a2 2 0 0 1 2 2V55a2 2 0 0 1-2 2H43a2 2 0 0 1-2-2z" fill="#2F5BEA"/></svg>
-    <h1>Delete your OrbitFiles account</h1>
-  </header>
-  <p class="updated">Last updated: 12 November 2026</p>
-
-  <p class="summary">An OrbitFiles account is optional: you only have one if you chose <strong>Sign in with Google</strong> in the OrbitFiles app (by Usman Bhana). Deleting it removes your account and everything stored with it from our server. The connections on your phone stay there until you remove them.</p>
-
-  <h2>Delete it in the app</h2>
-  <ol>
-    <li>Open OrbitFiles and go to <strong>More</strong>.</li>
-    <li>Tap your account (your name and email) at the top.</li>
-    <li>Tap <strong>Delete account</strong>, then <strong>Delete</strong> to confirm.</li>
-  </ol>
-  <p>Your phone needs an internet connection. The account is deleted straight away, and every phone signed in to it is signed out the next time it opens OrbitFiles.</p>
-
-  <h2>No longer have the app?</h2>
-  <p>Email <a href="mailto:ubhana123@gmail.com?subject=Delete%20my%20OrbitFiles%20account">ubhana123@gmail.com</a> with the subject "Delete my OrbitFiles account", from the Google account's email address you signed in with, so we know the request is yours. If you can't send from that address, tell us which address it is and we'll reply to it to check. We delete the account within 7 days and reply when it's done.</p>
-
-  <h2>What is deleted</h2>
-  <ul>
-    <li>Your account: the email address and name that came from Google, and the link to your Google account.</li>
-    <li>Your connections saved to the account: their names, settings, and the sign-in tokens, passwords and keys stored encrypted on our server.</li>
-    <li>Your devices list: the names of the phones signed in to the account and when each last synced.</li>
-  </ul>
-
-  <h2>What is kept</h2>
-  <ul>
-    <li><strong>Backups:</strong> copies of the server's database are kept for up to 7 days, so your data can stay in a backup for up to 7 days after you delete the account. Then it's gone. Backups are only used to restore the server after a failure.</li>
-    <li><strong>On your phone:</strong> OrbitFiles keeps the connections, settings and transfer history on your phone. Remove connections in the app, or uninstall it or clear its data, to delete them.</li>
-    <li><strong>Your cloud services:</strong> nothing in your Google Drive, Dropbox or any other service you connected is touched. To stop OrbitFiles reaching one, remove the connection in the app, or revoke its access in that service's settings.</li>
-  </ul>
-  <p>Deleting the account doesn't delete your Google account. To remove OrbitFiles from your Google account's sign-in list, see <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
-
-  <h2>Questions</h2>
-  <p>See the <a href="../">privacy policy</a>, or email <a href="mailto:ubhana123@gmail.com">ubhana123@gmail.com</a>.</p>
-
-  <footer>OrbitFiles © 2026 Usman Bhana</footer>
-</main>
+<p>OrbitFiles has moved to <a href="https://orbitfiles.app/privacy/delete-account/">orbitfiles.app/privacy/delete-account/</a>.</p>
 </body>
 </html>

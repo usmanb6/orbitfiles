@@ -1,8 +1,11 @@
 # OrbitFiles
 
-The public pages for the OrbitFiles Android app:
+OrbitFiles' website has moved to https://orbitfiles.app. These pages only send older links there:
 
-- Privacy policy and terms: https://usmanb6.github.io/orbitfiles/privacy/
-- Delete your account: https://usmanb6.github.io/orbitfiles/privacy/delete-account/
+- Privacy policy and terms: https://orbitfiles.app/privacy/
+- Delete your account: https://orbitfiles.app/privacy/delete-account/
+- Help: https://orbitfiles.app/help/
 
-The app itself is not open source. Contact: ubhana123@gmail.com
+`oauth/` stays as it was: app builds from before the move send Box sign-ins to it.
+
+The app itself is not open source.

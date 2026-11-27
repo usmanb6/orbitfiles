@@ -4,127 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OrbitFiles Privacy and Terms</title>
-<meta name="description" content="What OrbitFiles does with your information: an optional Google sign-in that syncs your connections, encrypted, to our server; no analytics; ads from Google AdMob.">
-<!-- Published at https://usmanb6.github.io/orbitfiles/privacy/ from the public repo usmanb6/orbitfiles: copy changes there. Keep in step with docs/privacy-policy.md. -->
-<style>
-  :root {
-    --bg: #F6F7F9; --surface: #FFFFFF; --border: #E3E6EB;
-    --text: #14171C; --muted: #5B6472; --accent: #2F5BEA;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0F1115; --surface: #171A20; --border: #2A2F38;
-      --text: #ECEEF2; --muted: #A2AAB8; --accent: #7C9BFF; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Inter, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
-  header svg { width: 52px; height: 52px; flex: none; }
-  h1 { font-size: 26px; line-height: 1.25; margin: 0; }
-  .updated { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
-  .summary { background: var(--surface); border: 1px solid var(--border);
-    border-radius: 12px; padding: 16px 18px; margin-bottom: 8px; }
-  h2 { font-size: 19px; margin: 32px 0 8px; }
-  ul { padding-left: 22px; } li { margin: 6px 0; }
-  a { color: var(--accent); }
-  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
-</style>
+<link rel="canonical" href="https://orbitfiles.app/privacy/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://orbitfiles.app/privacy/">
+<script>location.replace("https://orbitfiles.app/privacy/" + location.search + location.hash);</script>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:480px;margin:0 auto;padding:64px 16px;text-align:center}</style>
 </head>
 <body>
-<main>
-  <header>
-    <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#2F5BEA"/><g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M29.9 27.7A30 30 0 0 1 70.1 27.7M65.1 27.5 70.1 27.7 69.4 22.8"/><path d="M79.3 43.8A30 30 0 0 1 59.3 78.5M61.9 74.3 59.3 78.6 63.9 80.4"/><path d="M40.7 78.5A30 30 0 0 1 20.7 43.8M23 48.2 20.6 43.7 16.7 46.8"/></g><circle cx="24" cy="35" r="8" fill="#F28A12" stroke="#2F5BEA" stroke-width="3"/><circle cx="76" cy="35" r="8" fill="#38B2F5" stroke="#2F5BEA" stroke-width="3"/><circle cx="50" cy="80" r="8" fill="#22C55E" stroke="#2F5BEA" stroke-width="3"/><rect x="35" y="37" width="30" height="26" rx="8" fill="#fff"/><path d="M41 45a2 2 0 0 1 2-2h5l2.5 2.5H57a2 2 0 0 1 2 2V55a2 2 0 0 1-2 2H43a2 2 0 0 1-2-2z" fill="#2F5BEA"/></svg>
-    <h1>OrbitFiles privacy policy and terms</h1>
-  </header>
-  <p class="updated">Last updated: 16 November 2026</p>
-
-  <p class="summary">OrbitFiles is a file manager for Android that moves files between your phone and the cloud storage and servers you connect to it. It is made by Usman Bhana ("we"). This policy explains what the app does with your information. In short: <strong>without an account, we collect nothing.</strong> If you choose to sign in with Google, we keep your name, email address and your connections (their passwords and keys encrypted) on our server, so they're on every phone you sign in on. We never see your files. The free version shows ads from Google, which uses some device data to do so (see "Ads" below). If you buy OrbitFiles Pro, Google Play takes the payment and RevenueCat keeps the record of your purchase (see "OrbitFiles Pro" below).</p>
-
-  <h2>What we collect</h2>
-  <p>Without an account or a purchase, nothing: OrbitFiles has no analytics and no crash reporting, and your files, file names, connection details and usage never reach us. An account is optional; everything in the app works without one. The third parties built into the app are Google's ad service and RevenueCat (for OrbitFiles Pro), described below.</p>
-
-  <h2>Your OrbitFiles account (optional)</h2>
-  <p>You can sign in with Google (More › Sign in) to keep your connections on every phone you sign in on. Google's own sign-in page opens in your browser; we never see your Google password. While you're signed in, our server (run by us on a server we rent) keeps:</p>
-  <ul>
-    <li><strong>From Google:</strong> your name and email address, and the link to your Google account. Not your photo, contacts or anything else in your Google account.</li>
-    <li><strong>Your connections:</strong> each one's name, type (for example "Dropbox") and the short detail shown under it (such as a server address or region), and its settings, sign-in tokens, passwords and keys. The settings and credentials are <strong>encrypted on the server</strong> with a key kept apart from the database and its backups; they're decrypted only to send them back to you, over HTTPS, when you sign in on a phone. When the app renews a service's sign-in token, the new one is saved to your account too.</li>
-    <li><strong>Your devices:</strong> the name and type of each phone signed in to the account (for example "Pixel 9", Android) and when it last synced, so you can see and remove them in More › your account › Devices.</li>
-    <li><strong>Request logs:</strong> the time, the page requested and the result of each request to the server, and your IP address, kept for 7 days to keep the service running and stop abuse. They never contain your credentials or files.</li>
-  </ul>
-  <p>We use this only to sign you in and sync your connections. We don't use it for ads, don't analyse it and don't sell it. Your files never go through our server: transfers still go directly between your phone and your services.</p>
-
-  <h2>Deleting your account</h2>
-  <p>In the app: More › your account › Delete account. It's deleted straight away, with your connections and devices list. Or email us (see <a href="delete-account/">Delete your OrbitFiles account</a>). Copies stay in the server's backups for up to 7 days, then they're gone. Signing out or deleting the account keeps the connections on your phone; remove them in the app, or uninstall it, to delete them there.</p>
-
-  <h2>What stays on your phone</h2>
-  <ul>
-    <li><strong>Connection details.</strong> When you connect a service (for example Google Drive, Dropbox, OneDrive, pCloud, Box, S3, SFTP, FTP or WebDAV), the sign-in tokens, passwords and keys are saved on your phone in Android's encrypted secure storage, and only there unless you sign in to an OrbitFiles account (above). They are used only to talk to that service.</li>
-    <li><strong>App data.</strong> Your settings, recent folders and transfer history are stored in the app's private storage on your phone.</li>
-    <li>Uninstalling the app, or clearing its data, deletes all of this.</li>
-  </ul>
-
-  <h2>Where your files go</h2>
-  <p>Files go only where you send them: from your phone to a service you connected, from that service to your phone, or between two services you connected. They travel directly between your phone and those services over encrypted connections where the service supports them (FTP and plain WebDAV servers may not). What each service does with your files is covered by its own privacy policy.</p>
-  <p>When you sign in to a service, its own sign-in page opens in your browser. OrbitFiles receives only the access token the service hands back.</p>
-
-  <h2>Ads</h2>
-  <p>The free version of OrbitFiles shows ads from Google AdMob: a banner, and sometimes a full-screen ad when you open Transfers after a transfer has finished. To show, measure and limit ads, and to prevent fraud, Google may collect your device's advertising ID, your IP address (to estimate your general location), basic device information and how you interact with the ads. Google doesn't get your files, file names or connections. How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
-  <ul>
-    <li>In the UK, the European Economic Area and Switzerland, the app asks for your consent before showing personalised ads. You can change your choice at any time in More › Privacy choices for ads.</li>
-    <li>You can reset or delete your advertising ID in Android's settings (Privacy › Ads).</li>
-    <li>With OrbitFiles Pro you see no ads.</li>
-  </ul>
-
-  <h2>OrbitFiles Pro (optional purchase)</h2>
-  <p>OrbitFiles Pro is an optional upgrade: unlimited cloud connections and no ads. It's sold as a monthly or yearly subscription or a one-time lifetime purchase, through Google Play.</p>
-  <ul>
-    <li><strong>Payment:</strong> Google Play takes the payment. We never see your card or bank details.</li>
-    <li><strong>Purchase records:</strong> To unlock Pro, the app uses RevenueCat (<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>), a service that checks purchases with Google Play for us. RevenueCat keeps a record of your purchases (which plan, when it started, renews or ends, and Google Play's order number), your phone's language and currency, and an ID that links them to you: your OrbitFiles account ID if you're signed in, or a random ID if you're not. With an account, that's how Pro follows you to your other phones.</li>
-    <li><strong>What it's used for:</strong> Only to unlock Pro and keep it working, and to give us totals such as how many people subscribe. Not for ads.</li>
-    <li><strong>Deleting it:</strong> Deleting your OrbitFiles account deletes your purchase records from RevenueCat too. Without an account, email us (see Contact) and we'll delete them. Deleting your account doesn't cancel a subscription: cancel it in Google Play. Google Play keeps its own record of the purchase under Google's policies.</li>
-  </ul>
-
-  <h2>Permissions</h2>
-  <ul>
-    <li><strong>All files access</strong> and <strong>photos, videos and audio</strong>: to show the files on your phone and copy them to and from your connected services.</li>
-    <li><strong>Notifications</strong> and <strong>foreground service</strong>: to show the progress of transfers and keep them going when the app is in the background.</li>
-    <li><strong>Internet and network state</strong>: to reach the services you connect, to sync your account if you sign in, to wait for Wi-Fi if you choose "Transfer on Wi-Fi only", and to load ads.</li>
-    <li><strong>Advertising ID</strong>: used by Google's ad service, as described under "Ads".</li>
-    <li><strong>Google Play billing</strong>: to buy OrbitFiles Pro.</li>
-  </ul>
-
-  <h2>Sharing</h2>
-  <p>We don't sell, share or transfer your account data to anyone. Google takes part in signing you in, under Google's policies. The ad data above goes from the app directly to Google, under Google's policies. RevenueCat handles purchase records only on our behalf and doesn't use them for its own purposes.</p>
-
-  <h2>Children</h2>
-  <p>OrbitFiles is not directed at children under 13.</p>
-
-  <h2>Changes</h2>
-  <p>If this policy changes, the new version will be posted here with a new date.</p>
-
-  <h2 id="terms">Terms of use</h2>
-  <ul>
-    <li>OrbitFiles is free to use. OrbitFiles Pro is an optional paid upgrade. It is provided "as is", without any warranty.</li>
-    <li>Pro subscriptions renew automatically at the price shown until you cancel them in Google Play (Play Store › Payments and subscriptions). A free trial becomes a paid subscription unless you cancel before it ends. Cancelling keeps Pro until the end of the period you've paid for. Refunds follow Google Play's refund policy.</li>
-    <li>Lifetime is a one-time payment for Pro on your account for as long as OrbitFiles offers Pro. If Pro ends, your connections stay usable; adding more than the free number needs Pro.</li>
-    <li>You're responsible for the services you connect and for following their terms. OrbitFiles only acts on your instructions.</li>
-    <li>Moving files deletes the originals after the copy has been checked, and deleting files may be permanent on some services. Keep backups of anything important; we aren't liable for lost or damaged files, to the extent the law allows.</li>
-    <li>Nothing here affects your rights under the law where you live.</li>
-  </ul>
-
-  <h2>Credits</h2>
-  <ul>
-    <li>File transfers use <a href="https://rclone.org">rclone</a> (MIT licence).</li>
-    <li>pCloud logo: Jane.dm, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Pcloud-logo.svg">Wikimedia Commons</a>. The app uses the cloud mark only.</li>
-    <li>Other service logos from <a href="https://simpleicons.org">Simple Icons</a> (CC0 1.0). All service names and logos are trademarks of their owners and are used only to name the services; OrbitFiles is not affiliated with or endorsed by them.</li>
-    <li>Inter typeface by Rasmus Andersson (SIL Open Font License 1.1).</li>
-  </ul>
-
-  <h2>Contact</h2>
-  <p>Questions or feedback: <a href="mailto:ubhana123@gmail.com">ubhana123@gmail.com</a></p>
-
-  <footer>OrbitFiles © 2026 Usman Bhana</footer>
-</main>
+<p>OrbitFiles has moved to <a href="https://orbitfiles.app/privacy/">orbitfiles.app/privacy/</a>.</p>
 </body>
 </html>
